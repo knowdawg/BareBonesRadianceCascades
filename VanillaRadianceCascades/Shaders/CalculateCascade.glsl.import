@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://d2p5jdtxgvp5h"
+path="res://.godot/imported/CalculateCascade.glsl-a5bc543103a6bf77b625128253a4dc3a.res"
+
+[deps]
+
+source_file="res://VanillaRadianceCascades/Shaders/CalculateCascade.glsl"
+dest_files=["res://.godot/imported/CalculateCascade.glsl-a5bc543103a6bf77b625128253a4dc3a.res"]
+
+[params]
+

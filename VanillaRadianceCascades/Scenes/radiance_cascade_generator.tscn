@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://sckn716uogtf"]
+
+[ext_resource type="Script" uid="uid://4hy4kybccleh" path="res://VanillaRadianceCascades/Scripts/radiance_cascade_generator.gd" id="1_ilkq6"]
+
+[node name="RadianceCascadeGenerator" type="Node" unique_id=1034939958]
+script = ExtResource("1_ilkq6")

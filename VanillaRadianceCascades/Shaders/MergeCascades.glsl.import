@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://ca5y4omy341gt"
+path="res://.godot/imported/MergeCascades.glsl-c08f1e891264bf3c39040b8038aa6820.res"
+
+[deps]
+
+source_file="res://VanillaRadianceCascades/Shaders/MergeCascades.glsl"
+dest_files=["res://.godot/imported/MergeCascades.glsl-c08f1e891264bf3c39040b8038aa6820.res"]
+
+[params]
+

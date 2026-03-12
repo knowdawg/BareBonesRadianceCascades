@@ -1,0 +1,14 @@
+[remap]
+
+importer="glsl"
+type="RDShaderFile"
+uid="uid://bjhayy3iys7du"
+path="res://.godot/imported/IntegrateCascade.glsl-b879cc4a2ebe7559ecef807642c30aa8.res"
+
+[deps]
+
+source_file="res://VanillaRadianceCascades/Shaders/IntegrateCascade.glsl"
+dest_files=["res://.godot/imported/IntegrateCascade.glsl-b879cc4a2ebe7559ecef807642c30aa8.res"]
+
+[params]
+
